@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amrivya - Home-Made Pickles, Pure Hand-Ground Spices & Cold-Pressed Oils | amrivya.com</title>
+    <meta name="description" content="Amrivya offers 100% home-made pickles (Nimbu, Haldi, Aam), pure hand-ground spices (Hing, Haldi, Mirchi, Dhaniya), and cold-pressed oils (Sarson, Til, Moongfali, Nariyal). Order on WhatsApp.">
+    <meta name="keywords" content="Amrivya, amrivya.com, ghar ka achar, home pise masale, kacchi ghani tel, sarson tel, til tel, moongfali tel, nariyal tel, nimbu achar, haldi achar">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container navbar">
+            <a href="#" class="logo">
+                <div class="logo-icon">A</div>
+                <div class="logo-text">
+                    <span class="brand-name">Amrivya</span>
+                    <span class="brand-tagline">Shuddh & Paramparik</span>
+                </div>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#products">Hamare Products</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#faq">FAQs</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartBtn" title="View Order Inquiry Cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-badge" id="cartCount">0</span>
+                </button>
+                <a href="https://api.whatsapp.com/send?phone=&text=Namaste%20Amrivya!%20Mujhe%20products%20ke%20rate%20aur%20jankari%20chahiye." target="_blank" class="btn btn-whatsapp btn-sm">
+                    <i class="fab fa-whatsapp"></i> WhatsApp Inquiry
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="badge badge-organic" style="margin-bottom: 16px;"><i class="fas fa-certificate"></i> 100% Home-Made & Pure</span>
+                <h1>घर की मिठास और <span>शुद्धता का स्वाद</span></h1>
+                <p class="hero-subtitle">अमदिव्या (Amrivya) लाता है आपके लिए घर का बना अचार (नींबू, हल्दी, आम), घर पर पिसे मसाले (हींग, हल्दी, मिर्च, धनिया) और शुद्ध कच्ची घानी का तेल (सरसों, तिल, मूंगफली, नारियल)।</p>
+                
+                <div class="hero-cta">
+                    <a href="#products" class="btn btn-primary">
+                        <i class="fas fa-store"></i> Products Dekhein
+                    </a>
+                    <a href="https://api.whatsapp.com/send?text=Namaste%20Amrivya!%20Mujhe%20products%20ki%20rate%20list%20chahiye." target="_blank" class="btn btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> WhatsApp Inquiry
+                    </a>
+                </div>
+
+                <div class="hero-features">
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>No Preservatives</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-mortar-pestle"></i>
+                        <span>Ghar Par Pise Masale</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-tint"></i>
+                        <span>Kacchi Ghani Tel</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image-wrapper">
+                <img src="assets/hero.png" alt="Amrivya Spices and Oils" class="hero-image">
+                <div class="floating-card">
+                    <i class="fas fa-award"></i>
+                    <div class="floating-card-text">
+                        <p>100% Pure Guaranteed</p>
+                        <span>Ghar Ka Asli Swad</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- E-Commerce Partners Bar -->
+    <section class="partners-section">
+        <div class="container">
+            <p class="partners-title">Aap Apne Manpasand Platform Se Bhi Mangwa Sakte Hain</p>
+            <div class="partners-grid">
+                <div class="partner-card"><i class="fas fa-bolt" style="color: #F7C600;"></i> Blinkit</div>
+                <div class="partner-card"><i class="fas fa-shopping-bag" style="color: #2874F0;"></i> Flipkart</div>
+                <div class="partner-card"><i class="fab fa-amazon" style="color: #FF9900;"></i> Amazon</div>
+                <div class="partner-card"><i class="fas fa-truck-fast" style="color: #8B5CF6;"></i> Zepto</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Showcase Section -->
+    <section class="products-section" id="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Hamare Pure Products</h2>
+                <p class="section-desc">Ghar ke bane aachar, ghar par pise masale aur shuddh kacchi ghani tel ki range. Direct WhatsApp par rate aur jankari ke liye inquire karein.</p>
+            </div>
+
+            <div class="controls-bar">
+                <div class="category-tabs">
+                    <button class="tab-btn active" data-category="all">Sabhi Products</button>
+                    <button class="tab-btn" data-category="achar">Ghar Ka Achar</button>
+                    <button class="tab-btn" data-category="masale">Ghar Pe Pise Masale</button>
+                    <button class="tab-btn" data-category="tel">Kacchi Ghani Tel</button>
+                </div>
+
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Product khojhein (e.g. Nimbu, Hing, Til)...">
+                </div>
+            </div>
+
+            <!-- Dynamic Product Grid -->
+            <div class="product-grid" id="productGrid">
+                <!-- Javascript will populate products here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container about-grid">
+            <div class="about-content">
+                <span class="badge badge-bestseller" style="margin-bottom: 12px;">Hamari Kahani</span>
+                <h2>Kyun Chuney Amrivya?</h2>
+                <p>Amrivya ki shuruaat ek hi uddeshya se hui hai - har ghar tak bina kisi chemical ya preservative ke, ghar ke haath ka bana asli swad aur shuddhata pahunchana.</p>
+                <p>Humare aachar (Nimbu, Haldi, Aam) ghar par पारंपरिक recipes se taiyar hote hain. Masale (Hing, Haldi, Mirchi, Dhaniya) ghar par hi pise jaate hain taaki unki asli khushboo bani rahe. Aur humara tel (Sarson, Til, Moongfali, Nariyal) 100% kacchi ghani se nikala jata hai.</p>
+
+                <div class="about-points">
+                    <div class="point-item">
+                        <i class="fas fa-seedling"></i>
+                        <h4>Ghar Ka Bana</h4>
+                        <p>100% Pure & Hygienic homemade preparation.</p>
+                    </div>
+                    <div class="point-item">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <h4>Zero Chemicals</h4>
+                        <p>Koi artificial color ya preservatives nahi.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center;">
+                <img src="assets/mango_pickle.png" alt="Amrivya Quality" style="width: 100%; max-width: 450px; border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);">
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Aam Taur Par Poochhe Jane Wale Sawal</h2>
+                <p class="section-desc">Amrivya products aur inquiry process ke bare mein jankari.</p>
+            </div>
+
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>1. Product ke rates kaise milenge?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Aap kisi bhi product ke niche 'Inquire' ya 'WhatsApp' button par click karke direct humse WhatsApp par rate list aur delivery detail praapt kar sakte hain.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>2. Kya sabhi masale ghar par pise gaye hain?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Ji haan! Amrivya ke sabhi masale (Hing, Haldi, Mirchi, Dhaniya) shuddh beejon aur roots se ghar par hi peese jaate hain bina kisi मिलावट ke.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>3. Delivery kahan kahan uplabdha hai?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Hum courier dwara poore India mein delivery karte hain. Iske alawa humare products e-commerce platforms par bhi jald available honge.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <a href="#" class="logo" style="margin-bottom: 16px;">
+                    <div class="logo-icon">A</div>
+                    <div class="logo-text">
+                        <span class="brand-name" style="color: #FFFFFF;">Amrivya</span>
+                        <span class="brand-tagline">amrivya.com</span>
+                    </div>
+                </a>
+                <p>Amrivya - Home-Made Pickles, Pure Hand-Ground Spices & Kacchi Ghani Cold-Pressed Oils.</p>
+                <div class="social-links">
+                    <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-btn"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="footer-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Hamare Products</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#faq">FAQs</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="footer-title">Categories</h4>
+                <ul class="footer-links">
+                    <li><a href="#products">Ghar Ka Achar (Nimbu, Haldi, Aam)</a></li>
+                    <li><a href="#products">Ghar Pe Pise Masale</a></li>
+                    <li><a href="#products">Kacchi Ghani Tel</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4 class="footer-title">Sampark Karein</h4>
+                <p><i class="fas fa-globe"></i> Website: amrivya.com</p>
+                <p><i class="fab fa-whatsapp"></i> WhatsApp Inquiry Available</p>
+                <p><i class="fas fa-envelope"></i> Email: support@amrivya.com</p>
+                <p><i class="fas fa-shield-halved"></i> 100% Quality Assurance</p>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Amrivya (amrivya.com). Sabhi Adhikar Surakshit Hain.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Inquiry Drawer / Slide-over -->
+    <div class="drawer-overlay" id="drawerOverlay">
+        <div class="drawer">
+            <div class="drawer-header">
+                <h3><i class="fab fa-whatsapp" style="color: #25D366;"></i> Rate Inquiry List</h3>
+                <button class="close-btn" id="closeDrawerBtn">&times;</button>
+            </div>
+            <div class="drawer-body" id="cartItems">
+                <!-- Cart Items generated dynamically -->
+            </div>
+            <div class="drawer-footer">
+                <button class="btn btn-whatsapp" id="sendWhatsappBtn" style="width: 100%;">
+                    <i class="fab fa-whatsapp"></i> Get Rates via WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Detail Modal -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div id="modalBody" style="display: contents;">
+                <!-- Dynamic content -->
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
